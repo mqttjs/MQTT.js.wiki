@@ -159,19 +159,11 @@ Emitted when an MQTT connect packet is received by the client.
 * `versionNum`: the protocol version number
 * `keepalive`: the client's keepalive period
 * `client`: the client's ID
-* `will`: an object of the form:
-  
-    `{ "topic": "topic",
-      "payload": "payload",
-      "retain": false,
-      "qos": 0
-    }`
-
-  where `topic` is the client's will topic, 
-  `payload` is its will message,
-  `retain` is whether or not to retain the will message and 
-  `qos` is the QoS of the will message.
-
+* `will`: an object with the following keys:
+  * `topic`: the client's will topic
+  * `payload`: the will message
+  * `retain`: will retain flag
+  * `qos`: will qos level
 * `clean`: clean start flag
 * `username`: v3.1 username
 * `password`: v3.1 password
@@ -215,8 +207,11 @@ Emitted when an MQTT subscribe packet is received.
 `packet` is an object that may contain the properties:
 
 * `messageId`: the ID of the packet
-* `subscriptions`: a list of topics and their requested QoS level, 
-of the form `[{topic: 'a', qos: 0},...]`
+* `subscriptions`: an array of objects 
+representing the subscribed topics, containing the following keys
+  * `topic`: the topic subscribed to
+  * `qos`: the qos level of the subscription
+
 
 ### Event: 'suback'
 `function(packet) {}`
