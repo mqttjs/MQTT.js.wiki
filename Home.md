@@ -2,9 +2,9 @@
 
 ## api docs
 
-* [client](client)
-* [server](server)
-* [connection](connection)
+* [client](wiki/client)
+* [server](wiki/server)
+* [connection](wiki/connection)
 
 ## external resources
 
