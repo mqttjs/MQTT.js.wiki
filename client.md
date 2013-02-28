@@ -28,10 +28,9 @@ TLS etc.). It makes heavy use of `MqttConnection` (see:
 
 Instantiate a new instance of `MqttClient`
 
-`stream` is a subclass of the `Stream` class that supports
+* `stream` is a subclass of the `Stream` class that supports
 the `connect` event. Typically a `net.Socket`.
-
-`options` is the client connection options 
+* `options` is the client connection options 
 (see: [MqttConnection#connect](connection))
 
 ### MqttClient#publish(topic, message, options, callback)
