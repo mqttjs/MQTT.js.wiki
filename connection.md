@@ -239,4 +239,4 @@ unsubscribing from, of the form `[topic1, topic2, ...]`
 
 Emitted when an MQTT `[pingreq, pingresp, disconnect]` packet is received.
 
-`packet` is an empty object and can be ignored.
+`packet` only includes static header information and can be ignored.
