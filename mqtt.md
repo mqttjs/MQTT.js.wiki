@@ -7,7 +7,7 @@ generating mqtt clients and servers.
 
 ## mqtt#createServer([listener])
 
-Create a new `MqttServer` (see: (MqttServer)[server])
+Create a new `MqttServer` (see: [MqttServer](server))
 
 * `[listener]` - callback called on server `client` event
 
@@ -21,7 +21,7 @@ Create a new `MqttSecureServer`
 
 ## mqtt#createClient([port], [host], [options])
 
-Create a new `MqttClient` (see: (MqttClient)[client])
+Create a new `MqttClient` (see: [MqttClient](client))
 
 * `[port]` - broker port (default: 1883)
 * `[host]` - broker host (default: localhost)
@@ -39,7 +39,7 @@ Create a new secure `MqttClient`
 
 ## mqtt#createConnection([port], [host], [callback])
 
-Create a new `MqttConnection` (see: (MqttConnection)[connection])
+Create a new `MqttConnection` (see: [MqttConnection](connection))
 
 * `[port]` - broker port (default: 1883)
 * `[host]` - broker host (default: localhost)
