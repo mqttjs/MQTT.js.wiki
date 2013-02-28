@@ -15,3 +15,10 @@
 
 * [mqtt.org](http://mqtt.org) - Lots of handy mqtt resources
 * [mosquitto.org](http://mosquitto.org) - The best mqtt broker
+
+## projects
+
+* [mqtt-growl](https://github.com/adamvr/mqtt-growl) - mqtt notification over growl/libnotify
+* [mqtt-log-monitor](https://github.com/adamvr/mqtt-log-monitor) - monitor changes on log files
+* [qest](https://github.com/mcollina/qest) - mqtt-http bridge
+* [mosca](https://github.com/mcollina/mosca) - multi-transport mqtt broker
