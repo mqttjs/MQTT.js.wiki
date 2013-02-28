@@ -69,11 +69,13 @@ Close connection - send a disconnect packet and close the
 underlying stream
 
 ### Event 'connect'
-function() {}  
+
+`function() {}`  
 Emitted on successful connection (i.e. connack rc=0)
 
 ### Event 'message'
-function(topic, message) {}  
+
+`function(topic, message) {}`  
 Emitted when the client recieves a publish packet
 * `topic` topic of the received packet
 * `message` payload of the received packet
