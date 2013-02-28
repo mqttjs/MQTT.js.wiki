@@ -80,7 +80,7 @@ Instantiate a new MQTT server.
 `function(client) {}`  
 Emitted when a new TCP connection is received. `client` is an
 instance of `MqttServerClient`, a wrapper of `MqttConnection`
-(see [Connection](connection.md')).
+(see [MqttConnection](connection)).
 
 ## MqttSecureServer
 MqttSecureServer is a subclass of `tls.Server`. It has

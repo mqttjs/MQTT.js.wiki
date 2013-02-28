@@ -52,7 +52,7 @@ includes `cmd`, `dup`, `qos` and `retain` even when they do not
 apply to the packet. It will also contain the `length` of
 the packet.
 
-###client.connect([options])
+### MqttConnection#connect(options)
 Send an MQTT connect packet.
 
 `options` supports the following properties:
@@ -71,7 +71,7 @@ Send an MQTT connect packet.
 * `username`: username for protocol v3.1. `string`
 * `password`: password for protocol v3.1. `string`
 
-###client.connack([options])
+### MqttConnection#connack(options)
 Send an MQTT connack packet.
 
 `options` supports the following properties:
@@ -79,7 +79,7 @@ Send an MQTT connack packet.
 * `returnCode`: the return code of the connack, success is
 indicated by `0`. `number`
 
-###client.publish([options])
+### MqttConnection#publish([options])
 Send an MQTT publish packet.
 
 `options` supports the following properties:
@@ -92,14 +92,14 @@ Send an MQTT publish packet.
 required if qos > 0. `number`
 * `retain`: retain flag. `boolean`
 
-###client.\['puback', 'pubrec', 'pubcomp', 'unsuback'\]([options])
+### client#\<puback, pubrec, pubcomp, unsuback\>(options)
 Send an MQTT `[puback, pubrec, pubcomp, unsuback]` packet.
 
 `options` supports the following properties:
 
 * `messageId`: the ID of the packet
 
-###client.pubrel([options])
+### client#pubrel(options)
 Send an MQTT pubrel packet.
 
 `options` supports the following properties:
@@ -107,7 +107,7 @@ Send an MQTT pubrel packet.
 * `dup`: duplicate message flag
 * `messageId`: the ID of the packet
 
-###client.subscribe([options])
+### client#subscribe(options)
 Send an MQTT subscribe packet.
 
 `options` supports the following properties:
@@ -117,7 +117,7 @@ Send an MQTT subscribe packet.
 * `subscriptions`: a list of subscriptions of the form 
 `[{topic: a, qos: 0}, {topic: b, qos: 1}]` 
 
-###client.suback([options])
+### client#suback(options)
 Send an MQTT suback packet.
 
 `options` supports the following properties:
@@ -126,7 +126,7 @@ Send an MQTT suback packet.
 of the form `[0, 1, 2]`
 * `messageId`: the ID of the packet
 
-###client.unsubscribe([options])
+### client#unsubscribe(options)
 Send an MQTT unsubscribe packet.
 
 `options` supports the following properties:
@@ -136,7 +136,7 @@ Send an MQTT unsubscribe packet.
 * `unsubscriptions`: a list of topics to unsubscribe from, 
 of the form `["topic1", "topic2"]`
 
-###client.\['pingreq', 'pingresp', 'disconnect'\]()
+### client#<[pingreq, pingresp, disconnect>()
 Send an MQTT `[pingreq, pingresp, disconnect]` packet.
 
 ###Event: 'connected'
@@ -148,7 +148,7 @@ is connected.
 Note: only emitted by clients created using 
 `mqtt.createConnection()`.
 
-###Event: 'connect'
+### Event: 'connect'
 `function(packet) {}`
 
 Emitted when an MQTT connect packet is received by the client.
@@ -176,7 +176,7 @@ Emitted when an MQTT connect packet is received by the client.
 * `username`: v3.1 username
 * `password`: v3.1 password
 
-###Event: 'connack'
+### Event: 'connack'
 `function(packet) {}`
 
 Emitted when an MQTT connack packet is received by the client.
@@ -185,7 +185,7 @@ Emitted when an MQTT connack packet is received by the client.
 
 * `returnCode`: the return code of the connack packet
 
-###Event: 'publish'
+### Event: 'publish'
 `function(packet) {}`
 
 Emitted when an MQTT publish packet is received by the client.
@@ -197,7 +197,7 @@ Emitted when an MQTT publish packet is received by the client.
 * `messageId`: the ID of the packet
 * `qos`: the QoS level to publish at
 
-###Events: \['puback', 'pubrec', 'pubrel', 'pubcomp', 'unsuback'\]
+### Events: \<'puback', 'pubrec', 'pubrel', 'pubcomp', 'unsuback'\>
 `function(packet) {}`
 
 Emitted when an MQTT `[puback, pubrec, pubrel, pubcomp, unsuback]` 
@@ -207,7 +207,7 @@ packet is received by the client.
 
 * `messageId`: the ID of the packet
 
-###Event: 'subscribe'
+### Event: 'subscribe'
 `function(packet) {}`
 
 Emitted when an MQTT subscribe packet is received.
@@ -215,9 +215,10 @@ Emitted when an MQTT subscribe packet is received.
 `packet` is an object that may contain the properties:
 
 * `messageId`: the ID of the packet
-* `subscriptions`: a list of topics and their requested QoS level, of the form `[{topic: 'a', qos: 0},...]`
+* `subscriptions`: a list of topics and their requested QoS level, 
+of the form `[{topic: 'a', qos: 0},...]`
 
-###Event: 'suback'
+### Event: 'suback'
 `function(packet) {}`
 
 Emitted when an MQTT suback packet is received.
@@ -227,7 +228,7 @@ Emitted when an MQTT suback packet is received.
 * `messageId`: the ID of the packet
 * `granted`: a vector of granted QoS levels
 
-###Event: 'unsubscribe'
+### Event: 'unsubscribe'
 `function(packet) {}`
 
 Emitted when an MQTT unsubscribe packet is received.
@@ -235,9 +236,10 @@ Emitted when an MQTT unsubscribe packet is received.
 `packet` is an object that may contain the properties:
 
 * `messageId`: the ID of the packet
-* `unsubscriptions`: a list of topics the client is unsubscribing from, of the form `[topic1, topic2, ...]`
+* `unsubscriptions`: a list of topics the client is 
+unsubscribing from, of the form `[topic1, topic2, ...]`
 
-###Events: \['pingreq', 'pingresp', 'disconnect'\]
+### Events: \<'pingreq', 'pingresp', 'disconnect'\>
 `function(packet){}`
 
 Emitted when an MQTT `[pingreq, pingresp, disconnect]` packet is received.
