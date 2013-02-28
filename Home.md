@@ -2,6 +2,7 @@
 
 ## api docs
 
+* [top level](wiki/mqtt)
 * [client](wiki/client)
 * [server](wiki/server)
 * [connection](wiki/connection)
