@@ -74,10 +74,10 @@ methods and events:
 ### MqttServer([listener])
 Instantiate a new MQTT server.
 
-`listener` is a callback that is fired on the `client` event
+* `listener` is a callback that is fired on the `client` event
 
 ### Event: 'client'
-`function(client) {}`
+`function(client) {}`  
 Emitted when a new TCP connection is received. `client` is an
 instance of `MqttServerClient`, a wrapper of `MqttConnection`
 (see [Connection](connection.md')).
