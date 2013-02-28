@@ -5,6 +5,8 @@
 Rewrite everything that uses mqtt#createClient to use the 
 new API, everything else should work okay.
 
+See [example](migration-example)
+
 ## Introduction
 
 The jump to v0.2.0 has brought a few API breaking

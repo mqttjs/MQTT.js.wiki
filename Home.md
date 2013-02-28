@@ -1,5 +1,9 @@
 # mqttjs wiki
 
+## migration guide
+
+* [migration](wiki/migration)
+
 ## api docs
 
 * [top level](wiki/mqtt)
