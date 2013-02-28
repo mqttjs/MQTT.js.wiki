@@ -32,12 +32,12 @@ Instantiate a new instance of `MqttClient`
 the `connect` event. Typically a `net.Socket`.
 * `options` is the client connection options. Defaults to:
 
-   {
+   `{
       "keepalive": 10000,
       "clientId": "mqttjs_" + crypto.randomBytes(16).toString('hex'),
       "protocolId": "MQIsdp",
       "protocolVersion: 3
-    }
+    }`
 
 (see: [MqttConnection#connect](connection))
 
