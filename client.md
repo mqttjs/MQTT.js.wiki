@@ -31,7 +31,7 @@ Instantiate a new instance of `MqttClient`
 * `stream` is a subclass of the `Stream` class that supports
 the `connect` event. Typically a `net.Socket`.
 * `options` is the client connection options (see: [MqttConnection#connect](connection)). Defaults:
-  * `keepalive`: `10000`
+  * `keepalive`: `10`
   * `clientId`: `'mqttjs'_ + crypto.randomBytes(16).toString('hex')`
   * `protocolId`: `'MQIsdp'`
   * `protocolVersion`: `3`
@@ -56,7 +56,12 @@ Subscribe to a topic or topics
 topics to subscribe to.
 * `options` is the options to subscribe with, including:
   * `qos` qos subscription level
-* `callback` callback fired on suback
+* `callback` - `function(err, granted)` 
+callback fired on suback where:
+  * `err` a subscription error
+  * `granted` is an array of `{topic, qos}` where:
+    * `topic` is a subscribed to topic
+    * `qos` is the granted qos level on it
 
 ### MqttClient#unsubscribe(topic, callback)
 

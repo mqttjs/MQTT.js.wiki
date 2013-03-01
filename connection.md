@@ -59,7 +59,7 @@ Send an MQTT connect packet.
 
 * `protocolId`: Protocol ID, usually `MQIsdp`. `string`
 * `protocolVersion`: Protocol version, usually 3. `number`
-* `keepalive`: keepalive period. `number`
+* `keepalive`: keepalive period in seconds. `number`
 * `clientId`: client ID. `string`
 * `will`: the client's will message options. 
 `object` that supports the following properties:
