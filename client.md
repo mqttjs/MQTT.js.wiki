@@ -83,7 +83,8 @@ Emitted on successful connection (i.e. connack rc=0)
 
 ### Event 'message'
 
-`function(topic, message) {}`  
+`function(topic, message, packet) {}`  
 Emitted when the client recieves a publish packet
 * `topic` topic of the received packet
 * `message` payload of the received packet
+* `packet` received packet, as used in [MqttConnection](connection)
