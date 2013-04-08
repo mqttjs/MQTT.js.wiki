@@ -158,7 +158,7 @@ Emitted when an MQTT connect packet is received by the client.
 * `version`: the protocol version string
 * `versionNum`: the protocol version number
 * `keepalive`: the client's keepalive period
-* `client`: the client's ID
+* `clientId`: the client's ID
 * `will`: an object with the following keys:
   * `topic`: the client's will topic
   * `payload`: the will message
