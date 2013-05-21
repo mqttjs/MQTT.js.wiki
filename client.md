@@ -24,7 +24,7 @@ TLS etc.). It makes heavy use of `MqttConnection` (see:
 * QoS flow
 * Default arguments to `MqttConnection` methods
 
-### MqttClient(stream, options)
+### MqttClient(stream, [options])
 
 Instantiate a new instance of `MqttClient`
 
@@ -37,7 +37,7 @@ the `connect` event. Typically a `net.Socket`.
   * `protocolVersion`: `3`
 
 
-### MqttClient#publish(topic, message, options, callback)
+### MqttClient#publish(topic, message, [options], [callback])
 
 Publish a message
 
@@ -48,7 +48,7 @@ Publish a message
   * `retain` retain flag
 * `callback` callback fired when the QoS handling completes
 
-### MqttClient#subscribe(topic, options, callback)
+### MqttClient#subscribe(topic, [options], [callback])
 
 Subscribe to a topic or topics
 
@@ -63,7 +63,7 @@ callback fired on suback where:
     * `topic` is a subscribed to topic
     * `qos` is the granted qos level on it
 
-### MqttClient#unsubscribe(topic, callback)
+### MqttClient#unsubscribe(topic, [callback])
 
 Unsubscribe from a topic or topics
 
