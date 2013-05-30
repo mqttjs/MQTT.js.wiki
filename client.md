@@ -52,7 +52,7 @@ Publish a message
 
 Subscribe to a topic or topics
 
-* `topic` is a `String` topic to subscribe to or an array of
+* `topic` is a `String` topic to subscribe to or an `Array` of
 topics to subscribe to.
 * `options` is the options to subscribe with, including:
   * `qos` qos subscription level
