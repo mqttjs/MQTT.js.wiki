@@ -139,6 +139,11 @@ of the form `["topic1", "topic2"]`
 ### client#<[pingreq, pingresp, disconnect>()
 Send an MQTT `[pingreq, pingresp, disconnect]` packet.
 
+### client#setEncoding(encoding)
+Set the encoding of incoming publish payloads
+
+`encoding`: encoding of the payload. See [buffer docs](http://nodejs.org/api/buffer.html#buffer_buffer)
+
 ###Event: 'connected'
 `function() {}`
 
