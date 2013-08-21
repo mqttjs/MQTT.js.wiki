@@ -24,18 +24,17 @@ TLS etc.). It makes heavy use of `MqttConnection` (see:
 * QoS flow
 * Default arguments to `MqttConnection` methods
 
-### MqttClient(stream, [options])
+### MqttClient(streamBuilder, [options])
 
 Instantiate a new instance of `MqttClient`
 
-* `stream` is a subclass of the `Stream` class that supports
+* `streamBuilder` is a function that returns a subclass of the `Stream` class that supports
 the `connect` event. Typically a `net.Socket`.
 * `options` is the client connection options (see: [MqttConnection#connect](connection)). Defaults:
   * `keepalive`: `10`
   * `clientId`: `'mqttjs'_ + crypto.randomBytes(16).toString('hex')`
   * `protocolId`: `'MQIsdp'`
   * `protocolVersion`: `3`
-
 
 ### MqttClient#publish(topic, message, [options], [callback])
 
