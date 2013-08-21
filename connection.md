@@ -46,6 +46,18 @@ Invalid arguments to the methods below will cause MqttConnection
 to emit `error` events, which, if unhandled, will cause the 
 program to terminate.
 
+Starting from v0.3.0, an MqttConnection is _just_ a [Writable](http://nodejs.org/api/stream.html#stream_class_stream_writable) stream,
+so it can be piped, like so:
+
+```js
+// stream is from somewhere, it might be a named pipe, a websocket, or whatever other transport
+
+var mqtt = require("mqtt");
+var conn = stream.pipe(new mqtt.MqttConnection());
+
+conn.publish("hello", "world");
+```
+
 For all events below `packet` will also contain all
 of the information contained in the MQTT static header. This
 includes `cmd`, `dup`, `qos` and `retain` even when they do not
