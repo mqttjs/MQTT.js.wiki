@@ -2,8 +2,7 @@
 
 ## Introduction
 
-This document will outline a client simple migration from
-mqttjs@0.1.8 to mqttjs@0.2.0.
+This document outlines a simple client migration from mqttjs@0.1.8 to mqttjs@0.2.0. The same changes are needed for mqttjs to mqtt.
 
 ## Original
 
@@ -47,3 +46,5 @@ mqttjs@0.1.8 to mqttjs@0.2.0.
         console.log('topic: ' + topic + ' payload: ' + message);
       });
     });
+
+Note: client.on('suback',function() {} appears to be deprecated
