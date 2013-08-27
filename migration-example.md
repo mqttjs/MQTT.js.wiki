@@ -47,4 +47,4 @@ This document outlines a simple client migration from mqttjs@0.1.8 to mqttjs@0.2
       });
     });
 
-Note: client.on('suback',function() {} appears to be deprecated
+Note: client.on('suback',function() {}) must be replaced by client.on('subscribe',function() {}) 
