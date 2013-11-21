@@ -35,6 +35,7 @@ the `connect` event. Typically a `net.Socket`.
   * `clientId`: `'mqttjs'_ + crypto.randomBytes(16).toString('hex')`
   * `protocolId`: `'MQIsdp'`
   * `protocolVersion`: `3`
+  * `encoding`: `'utf8'` (set to `'binary'` for receiving binary payloads)
 
 ### MqttClient#publish(topic, message, [options], [callback])
 
