@@ -44,3 +44,14 @@ Create a new `MqttConnection` (see: [MqttConnection](connection))
 * `[port]` - broker port (default: 1883)
 * `[host]` - broker host (default: localhost)
 * `[callback]` - fired on underlying stream connect
+
+## mqtt#connect(brokerUrl, [options])
+
+Create a new `MqttClient` (see: [MqttClient](client))
+
+The brokerUrl supports normal connections using `mqtt://` or `tcp://` and secure connections using `mqtts://` or `ssl://`.
+
+Passing the clientId is also supported, for example `mqtt://user@localhost?clientId=123abc`.
+
+* `brokerUrl` - broker Url, which is required.
+* `[options]` - connect options
