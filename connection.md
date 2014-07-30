@@ -64,6 +64,9 @@ includes `cmd`, `dup`, `qos` and `retain` even when they do not
 apply to the packet. It will also contain the `length` of
 the packet.
 
+`MqttConnection#stream` exposes the underlining `stream` object,
+so you can retrieve all the TCP-related options, as exposed by [Socket](http://nodejs.org/api/net.html#net_class_net_socket).
+
 ### MqttConnection#connect(options)
 Send an MQTT connect packet.
 
