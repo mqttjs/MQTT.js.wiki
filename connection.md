@@ -27,7 +27,7 @@ and can be used in exactly the same way.
         protocolId: 'MQIsdp',
         protocolVersion: 3,
         clientId: 'example',
-        keepalive: 30000
+        keepalive: 30
       });
 
       client.on('connack', function(packet) {
