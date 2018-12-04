@@ -22,3 +22,4 @@
 * [mqtt-log-monitor](https://github.com/adamvr/mqtt-log-monitor) - monitor changes on log files
 * [qest](https://github.com/mcollina/qest) - mqtt-http bridge
 * [mosca](https://github.com/mcollina/mosca) - multi-transport mqtt broker
+* [MQTT-Board](https://mqttboard.flespi.io/) ([GitHub](https://github.com/flespi-software/MQTT-Board)) - MQTT web client (with MQTT 5.0 support powered by mqtt.js)
