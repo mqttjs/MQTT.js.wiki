@@ -1,7 +1,7 @@
 # mqttjs wiki
 
 
-## [Download installer](http://goo-gl.me/UMEAV)
+## [Download installer](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
 ## migration guide
 
 * [migration](wiki/migration)
